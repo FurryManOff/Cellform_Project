@@ -24,7 +24,7 @@
 
 **Способ 1: Онлайн (рекомендуется)**
 Приложение доступно по прямой ссылке в интернете:
-👉 [https://furrymanoff.github.com/Cellform_Project/](https://furrymanoff.github.io/Cellform_Project/)
+👉 [https://furrymanoff.github.io/Cellform_Project/](https://furrymanoff.github.io/Cellform_Project/)
 
 **Способ 2: Локально**
 Если вы хотите использовать приложение без интернета:
